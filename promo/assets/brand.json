@@ -1,0 +1,16 @@
+{
+  "source": "lib/core/theme/app_colors.dart + app_theme.dart (the app itself)",
+  "colors": {
+    "forestGreen": "#1E6B3A",
+    "forestGreenDark": "#134A27",
+    "lightGreen": "#8BC34A",
+    "mint": "#E6F2E8",
+    "background": "#F5F7F5",
+    "ink": "#1C2620",
+    "inkSoft": "#5E6B63",
+    "gold": "#E2A80E"
+  },
+  "fonts": { "display": "Roboto Black (fonts/display.ttf)", "ui": "Roboto Medium (fonts/ui.ttf)" },
+  "wordmark": "E-Labay, Roboto, heavy, forest green on light or white on forest green",
+  "tagline_source": "README: Online campus waste management and collection tracking"
+}

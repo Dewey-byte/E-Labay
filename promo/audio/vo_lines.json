@@ -1,0 +1,514 @@
+[
+ {
+  "line": 1,
+  "beat": 1,
+  "start": 0.653,
+  "end": 3.31,
+  "text": "How well does our campus segregate its waste?",
+  "speed": 1.0,
+  "phrases": [
+   [
+    0.653,
+    3.31
+   ]
+  ],
+  "words": [
+   [
+    "How",
+    0.653
+   ],
+   [
+    "well",
+    0.853
+   ],
+   [
+    "does",
+    1.073
+   ],
+   [
+    "our",
+    1.253
+   ],
+   [
+    "campus",
+    1.413
+   ],
+   [
+    "segregate",
+    1.793
+   ],
+   [
+    "its",
+    2.533
+   ],
+   [
+    "waste?",
+    2.633
+   ]
+  ]
+ },
+ {
+  "line": 2,
+  "beat": 9,
+  "start": 5.871,
+  "end": 10.535,
+  "text": "Meet E-Labay: waste collection tracking for our faculty offices.",
+  "speed": 1.0,
+  "phrases": [
+   [
+    5.871,
+    7.018
+   ],
+   [
+    7.318,
+    10.535
+   ]
+  ],
+  "words": [
+   [
+    "Meet",
+    5.871
+   ],
+   [
+    "E-Labay:",
+    6.171
+   ],
+   [
+    "waste",
+    7.318
+   ],
+   [
+    "collection",
+    7.631
+   ],
+   [
+    "tracking",
+    8.731
+   ],
+   [
+    "for",
+    8.811
+   ],
+   [
+    "our",
+    9.131
+   ],
+   [
+    "faculty",
+    9.291
+   ],
+   [
+    "offices.",
+    9.671
+   ]
+  ]
+ },
+ {
+  "line": 3,
+  "beat": 17.5,
+  "start": 11.414,
+  "end": 15.903,
+  "text": "The Collector schedules each pickup, and the office is notified right away.",
+  "speed": 1.0,
+  "phrases": [
+   [
+    11.414,
+    13.406
+   ],
+   [
+    13.566,
+    15.903
+   ]
+  ],
+  "words": [
+   [
+    "The",
+    11.414
+   ],
+   [
+    "Collector",
+    11.554
+   ],
+   [
+    "schedules",
+    11.874
+   ],
+   [
+    "each",
+    12.394
+   ],
+   [
+    "pickup,",
+    12.774
+   ],
+   [
+    "and",
+    13.566
+   ],
+   [
+    "the",
+    13.654
+   ],
+   [
+    "office",
+    13.774
+   ],
+   [
+    "is",
+    14.134
+   ],
+   [
+    "notified",
+    14.354
+   ],
+   [
+    "right",
+    14.894
+   ],
+   [
+    "away.",
+    15.334
+   ]
+  ]
+ },
+ {
+  "line": 4,
+  "beat": 26.5,
+  "start": 17.284,
+  "end": 22.86,
+  "text": "At collection, four waste categories are checked, and the score is calculated on the spot.",
+  "speed": 1.016,
+  "phrases": [
+   [
+    17.284,
+    18.226
+   ],
+   [
+    18.386,
+    20.358
+   ],
+   [
+    20.518,
+    22.86
+   ]
+  ],
+  "words": [
+   [
+    "At",
+    17.284
+   ],
+   [
+    "collection,",
+    17.504
+   ],
+   [
+    "four",
+    18.386
+   ],
+   [
+    "waste",
+    18.664
+   ],
+   [
+    "categories",
+    18.964
+   ],
+   [
+    "are",
+    19.544
+   ],
+   [
+    "checked,",
+    19.784
+   ],
+   [
+    "and",
+    20.518
+   ],
+   [
+    "the",
+    20.604
+   ],
+   [
+    "score",
+    20.744
+   ],
+   [
+    "is",
+    21.044
+   ],
+   [
+    "calculated",
+    21.284
+   ],
+   [
+    "on",
+    21.924
+   ],
+   [
+    "the",
+    22.244
+   ],
+   [
+    "spot.",
+    22.384
+   ]
+  ]
+ },
+ {
+  "line": 5,
+  "beat": 36,
+  "start": 23.48,
+  "end": 28.706,
+  "text": "Points are verified and recorded instantly. Never faked, never counted twice.",
+  "speed": 1.16,
+  "phrases": [
+   [
+    23.48,
+    26.002
+   ],
+   [
+    26.322,
+    27.224
+   ],
+   [
+    27.384,
+    28.706
+   ]
+  ],
+  "words": [
+   [
+    "Points",
+    23.48
+   ],
+   [
+    "are",
+    23.74
+   ],
+   [
+    "verified",
+    23.9
+   ],
+   [
+    "and",
+    24.4
+   ],
+   [
+    "recorded",
+    24.84
+   ],
+   [
+    "instantly.",
+    25.24
+   ],
+   [
+    "Never",
+    26.322
+   ],
+   [
+    "faked,",
+    26.6
+   ],
+   [
+    "never",
+    27.384
+   ],
+   [
+    "counted",
+    27.64
+   ],
+   [
+    "twice.",
+    28.04
+   ]
+  ]
+ },
+ {
+  "line": 6,
+  "beat": 45,
+  "start": 29.349,
+  "end": 33.876,
+  "text": "Offices get every result in real time and can track their progress.",
+  "speed": 1.015,
+  "phrases": [
+   [
+    29.349,
+    33.876
+   ]
+  ],
+  "words": [
+   [
+    "Offices",
+    29.349
+   ],
+   [
+    "get",
+    29.809
+   ],
+   [
+    "every",
+    30.029
+   ],
+   [
+    "result",
+    30.369
+   ],
+   [
+    "in",
+    30.749
+   ],
+   [
+    "real",
+    31.029
+   ],
+   [
+    "time",
+    31.269
+   ],
+   [
+    "and",
+    31.809
+   ],
+   [
+    "can",
+    32.349
+   ],
+   [
+    "track",
+    32.549
+   ],
+   [
+    "their",
+    32.909
+   ],
+   [
+    "progress.",
+    33.129
+   ]
+  ]
+ },
+ {
+  "line": 7,
+  "beat": 53,
+  "start": 34.567,
+  "end": 39.389,
+  "text": "And the campus leaderboard turns proper segregation into friendly competition.",
+  "speed": 1.021,
+  "phrases": [
+   [
+    34.567,
+    39.389
+   ]
+  ],
+  "words": [
+   [
+    "And",
+    34.567
+   ],
+   [
+    "the",
+    34.667
+   ],
+   [
+    "campus",
+    34.787
+   ],
+   [
+    "leaderboard",
+    35.107
+   ],
+   [
+    "turns",
+    35.767
+   ],
+   [
+    "proper",
+    36.247
+   ],
+   [
+    "segregation",
+    36.647
+   ],
+   [
+    "into",
+    37.367
+   ],
+   [
+    "friendly",
+    38.027
+   ],
+   [
+    "competition.",
+    38.447
+   ]
+  ]
+ },
+ {
+  "line": 8,
+  "beat": 61.5,
+  "start": 40.11,
+  "end": 45.613,
+  "text": "E-Labay. Segregate right, earn points, and keep our campus clean.",
+  "speed": 1.0,
+  "phrases": [
+   [
+    40.11,
+    40.912
+   ],
+   [
+    41.362,
+    42.494
+   ],
+   [
+    42.794,
+    43.731
+   ],
+   [
+    44.031,
+    45.613
+   ]
+  ],
+  "words": [
+   [
+    "E-Labay.",
+    40.11
+   ],
+   [
+    "Segregate",
+    41.362
+   ],
+   [
+    "right,",
+    42.01
+   ],
+   [
+    "earn",
+    42.794
+   ],
+   [
+    "points,",
+    42.97
+   ],
+   [
+    "and",
+    44.031
+   ],
+   [
+    "keep",
+    44.23
+   ],
+   [
+    "our",
+    44.39
+   ],
+   [
+    "campus",
+    44.59
+   ],
+   [
+    "clean.",
+    44.93
+   ]
+  ]
+ }
+]

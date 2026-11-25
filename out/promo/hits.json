@@ -1,0 +1,253 @@
+[
+ {
+  "beat": 0,
+  "t": 0.0013,
+  "label": "leaf springs in",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D5"
+  }
+ },
+ {
+  "beat": 8,
+  "t": 5.2187,
+  "label": "field folds into the icon",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.45
+  }
+ },
+ {
+  "beat": 8,
+  "t": 5.2187,
+  "label": "icon lands",
+  "sfx": "thud"
+ },
+ {
+  "beat": 13.5,
+  "t": 8.8057,
+  "label": "phone rises",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5,
+   "from": 400,
+   "to": 1600
+  }
+ },
+ {
+  "beat": 17,
+  "t": 11.0883,
+  "label": "screen: schedules",
+  "sfx": "click"
+ },
+ {
+  "beat": 26,
+  "t": 16.9579,
+  "label": "whip to assessment",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 28.2,
+  "t": 18.3927,
+  "label": "push to categories",
+  "sfx": "tick"
+ },
+ {
+  "beat": 31.2,
+  "t": 20.3493,
+  "label": "score bar",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E5"
+  }
+ },
+ {
+  "beat": 32.6,
+  "t": 21.2623,
+  "label": "review sheet",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 2200,
+   "to": 800
+  }
+ },
+ {
+  "beat": 35.5,
+  "t": 23.1536,
+  "label": "collection completed",
+  "sfx": "click"
+ },
+ {
+  "beat": 36,
+  "t": 23.4797,
+  "label": "+30 points",
+  "sfx": "coins"
+ },
+ {
+  "beat": 36.1,
+  "t": 23.5449,
+  "label": "+30 badge",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 44.5,
+  "t": 29.0232,
+  "label": "whip to faculty office",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.35
+  }
+ },
+ {
+  "beat": 48.8,
+  "t": 31.8276,
+  "label": "pan to dashboard",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "pan": 0.3
+  }
+ },
+ {
+  "beat": 52.5,
+  "t": 34.2407,
+  "label": "leaderboard",
+  "sfx": "click"
+ },
+ {
+  "beat": 55.5,
+  "t": 36.1972,
+  "label": "pan to your row",
+  "sfx": "tick"
+ },
+ {
+  "beat": 61.5,
+  "t": 40.1103,
+  "label": "green sheet + logo",
+  "sfx": "impact"
+ },
+ {
+  "beat": 61.75,
+  "t": 40.2733,
+  "label": "logo bell",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 46.363474138235055,
+  "t": 30.2386,
+  "label": "points notification",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 0.9992962054895974,
+  "t": 0.653,
+  "label": "hook word 1",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 1.3059604801749214,
+  "t": 0.853,
+  "label": "hook word 2",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 1.643291182328778,
+  "t": 1.073,
+  "label": "hook word 3",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 1.9192890295455696,
+  "t": 1.253,
+  "label": "hook word 4",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 2.164620449293829,
+  "t": 1.413,
+  "label": "hook word 5",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 2.747282571195945,
+  "t": 1.793,
+  "label": "hook word 6",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 3.8819403875316443,
+  "t": 2.533,
+  "label": "hook word 7",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 4.035272524874307,
+  "t": 2.633,
+  "label": "hook word 8",
+  "sfx": "tick",
+  "opts": {
+   "gain": 0.5
+  }
+ },
+ {
+  "beat": 63.4192759963139,
+  "t": 41.362,
+  "label": "tagline 1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 65.61499220306081,
+  "t": 42.794,
+  "label": "tagline 2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "B5"
+  }
+ },
+ {
+  "beat": 67.51171074198955,
+  "t": 44.031,
+  "label": "tagline 3",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "D6"
+  }
+ }
+]

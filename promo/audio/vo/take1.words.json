@@ -1,0 +1,548 @@
+[
+ {
+  "word": "How",
+  "start": 4.78,
+  "end": 5.3,
+  "p": 0.71
+ },
+ {
+  "word": "well",
+  "start": 5.3,
+  "end": 5.56,
+  "p": 0.99
+ },
+ {
+  "word": "does",
+  "start": 5.56,
+  "end": 5.88,
+  "p": 0.97
+ },
+ {
+  "word": "our",
+  "start": 5.88,
+  "end": 6.18,
+  "p": 0.98
+ },
+ {
+  "word": "campus",
+  "start": 6.18,
+  "end": 6.58,
+  "p": 0.87
+ },
+ {
+  "word": "secret",
+  "start": 6.58,
+  "end": 7.0,
+  "p": 0.86
+ },
+ {
+  "word": "its",
+  "start": 7.0,
+  "end": 7.54,
+  "p": 0.84
+ },
+ {
+  "word": "ways?",
+  "start": 7.54,
+  "end": 7.78,
+  "p": 0.82
+ },
+ {
+  "word": "Meet",
+  "start": 9.86,
+  "end": 9.86,
+  "p": 0.39
+ },
+ {
+  "word": "E",
+  "start": 9.86,
+  "end": 10.44,
+  "p": 0.17
+ },
+ {
+  "word": "-Labay.",
+  "start": 10.44,
+  "end": 11.88,
+  "p": 0.34
+ },
+ {
+  "word": "Ways",
+  "start": 12.78,
+  "end": 12.78,
+  "p": 0.44
+ },
+ {
+  "word": "collection",
+  "start": 12.78,
+  "end": 13.12,
+  "p": 0.65
+ },
+ {
+  "word": "tracking",
+  "start": 13.12,
+  "end": 13.84,
+  "p": 0.99
+ },
+ {
+  "word": "for",
+  "start": 13.84,
+  "end": 14.26,
+  "p": 0.98
+ },
+ {
+  "word": "our",
+  "start": 14.26,
+  "end": 14.56,
+  "p": 0.99
+ },
+ {
+  "word": "faculty",
+  "start": 14.56,
+  "end": 15.1,
+  "p": 0.94
+ },
+ {
+  "word": "offices.",
+  "start": 15.1,
+  "end": 15.62,
+  "p": 0.95
+ },
+ {
+  "word": "The",
+  "start": 16.88,
+  "end": 17.14,
+  "p": 0.99
+ },
+ {
+  "word": "collector",
+  "start": 17.14,
+  "end": 17.52,
+  "p": 0.63
+ },
+ {
+  "word": "schedules",
+  "start": 17.52,
+  "end": 18.26,
+  "p": 0.82
+ },
+ {
+  "word": "each",
+  "start": 18.26,
+  "end": 18.8,
+  "p": 0.99
+ },
+ {
+  "word": "pick",
+  "start": 18.8,
+  "end": 19.12,
+  "p": 0.54
+ },
+ {
+  "word": "up.",
+  "start": 19.12,
+  "end": 19.42,
+  "p": 0.89
+ },
+ {
+  "word": "And",
+  "start": 20.78,
+  "end": 20.86,
+  "p": 0.81
+ },
+ {
+  "word": "the",
+  "start": 20.86,
+  "end": 21.98,
+  "p": 0.9
+ },
+ {
+  "word": "office",
+  "start": 21.98,
+  "end": 22.3,
+  "p": 0.98
+ },
+ {
+  "word": "is",
+  "start": 22.3,
+  "end": 22.62,
+  "p": 1.0
+ },
+ {
+  "word": "notified",
+  "start": 22.62,
+  "end": 23.14,
+  "p": 0.96
+ },
+ {
+  "word": "right",
+  "start": 23.14,
+  "end": 23.5,
+  "p": 1.0
+ },
+ {
+  "word": "away.",
+  "start": 23.5,
+  "end": 23.92,
+  "p": 1.0
+ },
+ {
+  "word": "At",
+  "start": 24.58,
+  "end": 24.82,
+  "p": 0.99
+ },
+ {
+  "word": "collection,",
+  "start": 24.82,
+  "end": 25.34,
+  "p": 0.92
+ },
+ {
+  "word": "all",
+  "start": 26.1,
+  "end": 26.18,
+  "p": 0.58
+ },
+ {
+  "word": "ways",
+  "start": 26.18,
+  "end": 26.48,
+  "p": 0.83
+ },
+ {
+  "word": "categories",
+  "start": 26.48,
+  "end": 26.98,
+  "p": 0.93
+ },
+ {
+  "word": "are",
+  "start": 26.98,
+  "end": 27.4,
+  "p": 1.0
+ },
+ {
+  "word": "checked",
+  "start": 27.4,
+  "end": 27.7,
+  "p": 1.0
+ },
+ {
+  "word": "and",
+  "start": 27.7,
+  "end": 28.46,
+  "p": 0.64
+ },
+ {
+  "word": "the",
+  "start": 28.46,
+  "end": 28.62,
+  "p": 0.96
+ },
+ {
+  "word": "score",
+  "start": 28.62,
+  "end": 28.88,
+  "p": 0.99
+ },
+ {
+  "word": "is",
+  "start": 28.88,
+  "end": 29.12,
+  "p": 1.0
+ },
+ {
+  "word": "calculated",
+  "start": 29.12,
+  "end": 29.6,
+  "p": 0.99
+ },
+ {
+  "word": "on",
+  "start": 29.6,
+  "end": 30.1,
+  "p": 0.99
+ },
+ {
+  "word": "the",
+  "start": 30.1,
+  "end": 30.28,
+  "p": 0.99
+ },
+ {
+  "word": "spot.",
+  "start": 30.28,
+  "end": 30.56,
+  "p": 0.98
+ },
+ {
+  "word": "Points",
+  "start": 30.56,
+  "end": 32.0,
+  "p": 0.26
+ },
+ {
+  "word": "are",
+  "start": 32.0,
+  "end": 32.28,
+  "p": 0.99
+ },
+ {
+  "word": "verified",
+  "start": 32.28,
+  "end": 32.8,
+  "p": 0.99
+ },
+ {
+  "word": "and",
+  "start": 32.8,
+  "end": 33.22,
+  "p": 0.98
+ },
+ {
+  "word": "recorded",
+  "start": 33.22,
+  "end": 33.68,
+  "p": 0.99
+ },
+ {
+  "word": "instantly.",
+  "start": 33.68,
+  "end": 34.52,
+  "p": 0.99
+ },
+ {
+  "word": "Never",
+  "start": 35.42,
+  "end": 35.68,
+  "p": 0.97
+ },
+ {
+  "word": "fake,",
+  "start": 35.68,
+  "end": 36.0,
+  "p": 0.48
+ },
+ {
+  "word": "never",
+  "start": 36.64,
+  "end": 36.86,
+  "p": 0.99
+ },
+ {
+  "word": "counted",
+  "start": 36.86,
+  "end": 37.36,
+  "p": 0.98
+ },
+ {
+  "word": "twice.",
+  "start": 37.36,
+  "end": 37.8,
+  "p": 1.0
+ },
+ {
+  "word": "Office",
+  "start": 39.34,
+  "end": 39.34,
+  "p": 0.77
+ },
+ {
+  "word": "get",
+  "start": 39.34,
+  "end": 39.74,
+  "p": 0.72
+ },
+ {
+  "word": "every",
+  "start": 39.74,
+  "end": 40.12,
+  "p": 0.99
+ },
+ {
+  "word": "result",
+  "start": 40.12,
+  "end": 40.46,
+  "p": 0.93
+ },
+ {
+  "word": "in",
+  "start": 40.46,
+  "end": 40.84,
+  "p": 0.98
+ },
+ {
+  "word": "real",
+  "start": 40.84,
+  "end": 41.1,
+  "p": 0.98
+ },
+ {
+  "word": "time",
+  "start": 41.1,
+  "end": 41.5,
+  "p": 0.72
+ },
+ {
+  "word": "and",
+  "start": 41.5,
+  "end": 42.28,
+  "p": 0.91
+ },
+ {
+  "word": "can",
+  "start": 42.28,
+  "end": 42.48,
+  "p": 0.82
+ },
+ {
+  "word": "track",
+  "start": 42.48,
+  "end": 42.8,
+  "p": 0.92
+ },
+ {
+  "word": "their",
+  "start": 42.8,
+  "end": 43.16,
+  "p": 0.98
+ },
+ {
+  "word": "progress.",
+  "start": 43.16,
+  "end": 43.66,
+  "p": 1.0
+ },
+ {
+  "word": "And",
+  "start": 44.44,
+  "end": 44.62,
+  "p": 0.9
+ },
+ {
+  "word": "the",
+  "start": 44.62,
+  "end": 44.78,
+  "p": 0.64
+ },
+ {
+  "word": "campus",
+  "start": 44.78,
+  "end": 45.04,
+  "p": 0.28
+ },
+ {
+  "word": "letter",
+  "start": 45.04,
+  "end": 45.3,
+  "p": 0.13
+ },
+ {
+  "word": "record",
+  "start": 45.3,
+  "end": 45.76,
+  "p": 0.52
+ },
+ {
+  "word": "turns",
+  "start": 45.76,
+  "end": 46.62,
+  "p": 0.88
+ },
+ {
+  "word": "proper",
+  "start": 46.62,
+  "end": 46.98,
+  "p": 0.98
+ },
+ {
+  "word": "segregation",
+  "start": 46.98,
+  "end": 47.54,
+  "p": 0.99
+ },
+ {
+  "word": "into",
+  "start": 47.54,
+  "end": 48.16,
+  "p": 0.63
+ },
+ {
+  "word": "friendly",
+  "start": 48.16,
+  "end": 48.72,
+  "p": 0.79
+ },
+ {
+  "word": "competition.",
+  "start": 48.72,
+  "end": 49.6,
+  "p": 0.94
+ },
+ {
+  "word": "E",
+  "start": 50.82,
+  "end": 50.86,
+  "p": 0.22
+ },
+ {
+  "word": "-Labay.",
+  "start": 50.86,
+  "end": 51.44,
+  "p": 0.34
+ },
+ {
+  "word": "Segregate",
+  "start": 51.88,
+  "end": 52.32,
+  "p": 0.97
+ },
+ {
+  "word": "try,",
+  "start": 52.32,
+  "end": 52.62,
+  "p": 0.21
+ },
+ {
+  "word": "earn",
+  "start": 53.2,
+  "end": 53.58,
+  "p": 0.97
+ },
+ {
+  "word": "points",
+  "start": 53.58,
+  "end": 54.18,
+  "p": 0.99
+ },
+ {
+  "word": "and",
+  "start": 54.18,
+  "end": 54.9,
+  "p": 0.56
+ },
+ {
+  "word": "keep",
+  "start": 54.9,
+  "end": 55.16,
+  "p": 1.0
+ },
+ {
+  "word": "our",
+  "start": 55.16,
+  "end": 55.64,
+  "p": 0.96
+ },
+ {
+  "word": "campus",
+  "start": 55.64,
+  "end": 56.16,
+  "p": 0.96
+ },
+ {
+  "word": "clean.",
+  "start": 56.16,
+  "end": 56.54,
+  "p": 1.0
+ }
+]
