@@ -1,0 +1,98 @@
+# Codemagic CI configuration for building E-Labay for iOS in the cloud.
+# Docs: https://docs.codemagic.io/yaml-basic-configuration/yaml-getting-started/
+#
+# Both workflows are started manually from the Codemagic dashboard
+# (no automatic triggers, so build minutes are only used when you ask).
+
+definitions:
+  environment: &ios_env
+    # pubspec.lock requires Flutter >= 3.47.0 (project created with 3.47.1).
+    flutter: 3.47.9
+    # Default (stable) Xcode on Codemagic's macOS image. Pinned so image
+    # updates don't silently change the toolchain.
+    xcode: 26.6
+    cocoapods: default
+
+  scripts:
+    - &pub_get
+      name: Install Flutter dependencies
+      script: flutter pub get
+    - &analyze
+      name: Flutter analyze
+      # Reports lint/analysis issues in the log without blocking the build.
+      script: flutter analyze
+      ignore_failure: true
+    - &pods
+      name: Install CocoaPods dependencies
+      script: |
+        # Generates ios/Podfile (and Flutter's iOS config) if needed,
+        # then installs pods. Skipped automatically if the project uses
+        # Swift Package Manager instead of CocoaPods.
+        flutter build ios --config-only --release --no-codesign
+        if [ -f ios/Podfile ]; then
+          cd ios && pod install --repo-update
+        else
+          echo "No ios/Podfile - plugins resolved via Swift Package Manager."
+        fi
+
+workflows:
+  # Step 1: proves the app compiles for iOS. Needs no Apple account.
+  # Output is an unsigned Runner.app (cannot be installed on an iPhone).
+  ios-unsigned:
+    name: iOS unsigned build
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment: *ios_env
+    scripts:
+      - *pub_get
+      - *analyze
+      - *pods
+      - name: Build iOS (release, no code signing)
+        script: flutter build ios --release --no-codesign
+      - name: Zip Runner.app
+        script: |
+          cd build/ios/iphoneos
+          zip -qr "$CM_BUILD_DIR/E-Labay-unsigned-Runner.app.zip" Runner.app
+    artifacts:
+      - E-Labay-unsigned-Runner.app.zip
+      - flutter_drive.log
+
+  # Step 2: signed IPA for TestFlight / App Store.
+  # Requires (configured in the Codemagic web UI, never in this repo):
+  #   - Teams > Integrations > Developer Portal: an App Store Connect API key
+  #     saved under the name "codemagic_asc_key"
+  #   - The bundle ID ph.edu.elabay.eLabay registered, and an app record
+  #     created in App Store Connect (needed for TestFlight upload)
+  ios-signed:
+    name: iOS signed IPA (TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: codemagic_asc_key
+    environment:
+      <<: *ios_env
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: ph.edu.elabay.eLabay
+    scripts:
+      - *pub_get
+      - *analyze
+      - *pods
+      - name: Apply signing profiles to the Xcode project
+        script: xcode-project use-profiles
+      - name: Build signed IPA
+        script: |
+          # Each TestFlight upload needs a unique, increasing build number.
+          # Codemagic's BUILD_NUMBER increments per run; +2 keeps it above
+          # the current pubspec build number (1.0.1+2).
+          flutter build ipa --release \
+            --build-number=$((BUILD_NUMBER + 2)) \
+            --export-options-plist=/Users/builder/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+      - flutter_drive.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
